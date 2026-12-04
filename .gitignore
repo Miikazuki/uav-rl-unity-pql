@@ -1,0 +1,53 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Plastic / IDE / Solution files
+.plastic/
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity ML-Agents runtime timers & backups
+Assets/ML-Agents/Timers/
+*.bak
+*.bak.meta
+
+# Python & training outputs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+results/
+outputs/
+*.pt
+*.pth
+
+# Keep exported inference models and benchmark CSVs tracked
+!Assets/*.onnx
+!Assets/*.onnx.meta
+!data/*.csv

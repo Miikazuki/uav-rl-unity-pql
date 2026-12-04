@@ -1,0 +1,6 @@
+sesion_id,metodo,algoritmo,pasos_totales,fecha,hora_inicio,hora_fin,duracion_segundos,duracion_minutos,duracion_horas,pasos_por_segundo_fps,recompensa_inicial,recompensa_final,longitud_episodio_final
+benchmark_4metodos_2,Drone_PPO,PPO Base (On-Policy),500000,2026-11-22,17:10:34,23:00:00,20965.44,349.42,5.82,23.85,-9.1474,11.4789,217.74
+benchmark_4metodos_2,Drone_SAC,Soft Actor-Critic (Off-Policy),500000,2026-11-22,17:10:35,23:00:00,20965.04,349.42,5.82,23.85,-6.7735,6.1905,224.95
+benchmark_4metodos_2,Drone_Curiosity,PPO + Curiosity (ICM),500000,2026-11-22,17:10:34,22:59:59,20964.82,349.41,5.82,23.85,-11.2599,7.1355,177.96
+benchmark_4metodos_2,Drone_RND,PPO + RND (Destilación),500000,2026-11-22,17:10:35,22:59:58,20963.79,349.4,5.82,23.85,-9.5979,9.7526,148.88
+benchmark_4metodos_1,Drone_PPO,PPO (Área individual previa),500000,2026-11-22,16:06:22,16:49:24,2581.46,43.02,0.72,193.69,-9.2148,17.0792,339.94

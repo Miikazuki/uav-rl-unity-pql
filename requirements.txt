@@ -1,0 +1,17 @@
+# Entorno probado: Python 3.10.12 + CUDA 12.1 (NVIDIA RTX 3060 Ti)
+#
+# Paso 1 (recomendado): Instalar PyTorch con soporte CUDA 12.1 antes de este archivo:
+#   pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cu121
+#
+# Paso 2: Instalar dependencias restantes:
+#   pip install -r requirements.txt
+
+torch>=2.2.0
+mlagents==1.1.0
+mlagents-envs==1.1.0
+numpy>=1.23.5,<2.0.0
+onnx>=1.15.0
+tensorboard>=2.14.0
+matplotlib>=3.7.0
+requests>=2.31.0
+mcp>=1.0.0
